@@ -1,0 +1,1 @@
+"%PROGRAMFILES(X86)%\Google\Chrome Remote Desktop\CurrentVersion\remoting_start_host.exe" --code="4/0Ab32j93HFDUU66Ky713EgT_hf3G_y8z2x3tsbWNmP8bdtV7xoduSUIfeaQcCZWW6LsEhGw" --redirect-url="https://remotedesktop.google.com/_/oauthredirect" --name=%COMPUTERNAME%
